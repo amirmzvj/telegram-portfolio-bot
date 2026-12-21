@@ -11,9 +11,11 @@ A Persian Telegram bot that acts as an interactive résumé for **Amir Mahdi Zey
 
 Telegram-style mobile chat previews (Persian RTL, dark theme):
 
-| Start menu | Skills | Projects | Contact |
-|---|---|---|---|
-| <img src="docs/demo-start.svg" alt="Start menu demo" width="220"> | <img src="docs/demo-skills.svg" alt="Skills demo" width="220"> | <img src="docs/demo-projects.svg" alt="Projects demo" width="220"> | <img src="docs/demo-contact.svg" alt="Contact demo" width="220"> |
+| Start menu | Skills |
+|---|---|
+| <img src="docs/demo-start.svg" alt="Start menu demo" width="340"> | <img src="docs/demo-skills.svg" alt="Skills demo" width="340"> |
+| **Projects** | **Contact** |
+| <img src="docs/demo-projects.svg" alt="Projects demo" width="340"> | <img src="docs/demo-contact.svg" alt="Contact demo" width="340"> |
 
 ## Features
 - `/start` with inline keyboard menu (About / Skills / Projects / Contact)
