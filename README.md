@@ -9,7 +9,7 @@ A Persian Telegram bot that acts as an interactive résumé for **Amir Mahdi Zey
 
 ## Demo
 
-Visual mockups of the bot menus and responses:
+Telegram-style mobile chat previews (Persian RTL, dark theme):
 
 | Start menu | Skills | Projects | Contact |
 |---|---|---|---|
