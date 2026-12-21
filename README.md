@@ -7,6 +7,14 @@
 
 A Persian Telegram bot that acts as an interactive résumé for **Amir Mahdi Zeynali** — AI & Computer Vision Developer and web developer from Tabriz. Employers can browse the profile, skills and live portfolio projects from inside Telegram, with inline-keyboard navigation.
 
+## Demo
+
+Visual mockups of the bot menus and responses:
+
+| Start menu | Skills | Projects | Contact |
+|---|---|---|---|
+| <img src="docs/demo-start.svg" alt="Start menu demo" width="220"> | <img src="docs/demo-skills.svg" alt="Skills demo" width="220"> | <img src="docs/demo-projects.svg" alt="Projects demo" width="220"> | <img src="docs/demo-contact.svg" alt="Contact demo" width="220"> |
+
 ## Features
 - `/start` with inline keyboard menu (About / Skills / Projects / Contact)
 - `/about`, `/skills`, `/projects`, `/contact`, `/help` commands
